@@ -1,0 +1,9 @@
+{
+  "packageName": "ru.ex5emi.split",
+  "channel": "stable",
+  "versionCode": 83,
+  "versionName": "1.73",
+  "apkUrl": "https://github.com/medvedevdevgen-lab/EX5-EMI-Split/releases/download/v1.73/EX5-EMI-Split-1.73-One-APK.apk",
+  "sha256": "ce2d118bf58655b04f3b91c09b2754c1a1f8f7cbfa78410e966bc43c90c64579",
+  "notes": "Стабильная версия Split 1.73."
+}
