@@ -1,0 +1,9 @@
+{
+  "packageName": "ru.ex5emi.split",
+  "channel": "beta",
+  "versionCode": 85,
+  "versionName": "1.74-beta1",
+  "apkUrl": "https://github.com/medvedevdevgen-lab/EX5-EMI-Split/releases/download/v1.74-beta1/EX5-EMI-Split-1.74-beta1.apk",
+  "sha256": "541f6abf0c490d448d5090a706ca2483f0e4ff9abd131bf8268f179a0def0766",
+  "notes": "Свайпы от обоих краёв заблокированы. Исправлен самопроизвольный возврат после «Домой». Добавлены значок обновления, фоновая проверка новых версий и установка из приложения после подтверждения."
+}
