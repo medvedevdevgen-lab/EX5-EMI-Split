@@ -1,9 +1,9 @@
 {
   "packageName": "ru.ex5emi.split",
   "channel": "beta",
-  "versionCode": 87,
-  "versionName": "1.74-beta2",
-  "apkUrl": "https://github.com/medvedevdevgen-lab/EX5-EMI-Split/releases/download/v1.74-beta2/EX5-EMI-Split-1.74-beta2.apk",
-  "sha256": "72df5aad21683313dff5247c3b0fa5e546f9bde0736df771cd3b5cea276bc8bf",
-  "notes": "Исправлен путь установки на Flyme Auto: проверенное обновление Split устанавливает помощник по нажатию пользователя. Профили сохраняются; помощник обновляется без перезагрузки. Стабильная версия остаётся 1.73. Громкость ещё исследуется."
+  "versionCode": 89,
+  "versionName": "1.74-beta3",
+  "apkUrl": "https://github.com/medvedevdevgen-lab/EX5-EMI-Split/releases/download/v1.74-beta3/EX5-EMI-Split-1.74-beta3.apk",
+  "sha256": "7e2edd551f019e73035af064915fb3105a35dba33f834001cee26af0c68c4511",
+  "notes": "Вместо стрелки — надпись «Доступно обновление» рядом с RU/EN и версией. Исправлена установка обновлений на Flyme Auto. В веб-установщике доступны тестовая версия и стабильная 1.73. Профили сохраняются."
 }
